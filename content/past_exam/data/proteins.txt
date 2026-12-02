@@ -1,0 +1,11 @@
+Protein Name,MW (kDa),pI
+Albumin,66.5,4.7
+Insulin,5.8,5.4
+Hemoglobin,64.5,7.1
+Myoglobin,16.7,7.0
+Ferritin,474.0,4.5
+Catalase,240.0,6.0
+Amylase,55.0,6.7
+Trypsin,23.3,10.5
+Keratin,50.0,6.5
+Collagen,300.0,5.0
